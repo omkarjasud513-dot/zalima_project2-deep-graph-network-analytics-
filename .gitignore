@@ -1,1 +1,7 @@
-﻿data/
+data/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+paysim_predict_sample.csv
